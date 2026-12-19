@@ -245,6 +245,12 @@ build`'s page-data-collection step imports every route module (without invoking 
   require the user's own Coolify instance/account and Supabase project credentials — see the final
   response for exactly what's needed and what was completed without them.
 
+## Maintenance
+
+- [x] 2026-12-19: Security upgrade, Next.js and eslint-config-next 16.2.12 to 16.5.3. Format, lint,
+      typecheck, unit tests and a production build pass. Not re-run: Playwright e2e and the Supabase
+      integration tests.
+
 ---
 
 See the final response in-conversation for the honest completion status of each item above,
